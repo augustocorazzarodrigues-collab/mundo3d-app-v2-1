@@ -1,0 +1,4 @@
+import PageHeader from '@/components/PageHeader';
+import DataTable from '@/components/DataTable';
+import { rentabilidadeClientes } from '@/data/data';
+export default function Page(){return <><PageHeader eyebrow="Módulo" title="Rentabilidade Clientes" description="Análise dos clientes mais lucrativos e ticket médio."/><DataTable columns={[{ key: 'cliente', label: 'Cliente' },{ key: 'qtdPedidos', label: 'Qtd Pedidos' },{ key: 'receitaTotal', label: 'Receita Total', type: 'currency' },{ key: 'custoTotal', label: 'Custo Total', type: 'currency' },{ key: 'lucroTotal', label: 'Lucro Total', type: 'currency' },{ key: 'margemMedia', label: 'Margem Média', type: 'percent' },{ key: 'ticketMedio', label: 'Ticket Médio', type: 'currency' },{ key: 'classificacao', label: 'Classificação', type: 'badge' }]} rows={rentabilidadeClientes}/></>;}

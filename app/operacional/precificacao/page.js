@@ -1,0 +1,4 @@
+import PageHeader from '@/components/PageHeader';
+import DataTable from '@/components/DataTable';
+import { precificacao } from '@/data/data';
+export default function Page(){return <><PageHeader eyebrow="Módulo" title="Precificação" description="Preço sugerido, custo total, lucro unitário e status de preço."/><DataTable columns={[{ key: 'produto', label: 'Produto' },{ key: 'maquina', label: 'Máquina' },{ key: 'peso', label: 'Peso (g)' },{ key: 'tempo', label: 'Tempo (h)' },{ key: 'custoTotal', label: 'Custo Total', type: 'currency' },{ key: 'precoSugerido', label: 'Preço Sugerido', type: 'currency' },{ key: 'precoPraticado', label: 'Preço Praticado', type: 'currency' },{ key: 'lucroUnit', label: 'Lucro Unit.', type: 'currency' },{ key: 'margemReal', label: 'Margem Real', type: 'percent' },{ key: 'statusPreco', label: 'Status', type: 'badge' }]} rows={precificacao}/></>;}

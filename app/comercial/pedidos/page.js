@@ -1,0 +1,4 @@
+import PageHeader from '@/components/PageHeader';
+import DataTable from '@/components/DataTable';
+import { pedidos } from '@/data/data';
+export default function Page(){return <><PageHeader eyebrow="Módulo" title="Pedidos" description="Controle de pedidos com receita, custo, lucro, margem e status."/><DataTable columns={[{ key: 'dataPedido', label: 'Data', type: 'date' },{ key: 'cliente', label: 'Cliente' },{ key: 'produto', label: 'Produto' },{ key: 'descricao', label: 'Descrição' },{ key: 'qtd', label: 'Qtd' },{ key: 'precoUnit', label: 'Preço Unit.', type: 'currency' },{ key: 'receitaBruta', label: 'Receita', type: 'currency' },{ key: 'custoUnit', label: 'Custo Unit.', type: 'currency' },{ key: 'lucro', label: 'Lucro', type: 'currency' },{ key: 'margem', label: 'Margem', type: 'percent' },{ key: 'status', label: 'Status', type: 'badge' }]} rows={pedidos}/></>;}
